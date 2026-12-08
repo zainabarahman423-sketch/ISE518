@@ -33,7 +33,7 @@ No setup is needed. The notebook downloads the raw recordings straight from the 
 
   The loader retries interrupted downloads and keeps a local copy in `cwru_data/`, so re-running the notebook does not download the files again.
 
-- **Cleaned data:** [`cwru_windows_clean.csv`](cwru_windows_clean.csv), 3,473 windows of 0.1 s with the recording, window index, condition, fault diameter, load, speed and ten vibration features (RMS, peak, crest factor, kurtosis and skewness for each sensor). Part A of the notebook produces this file and Part B (modelling) reloads it. The raw file is also available at:
+- **Cleaned data:** [`cwru_windows_clean.csv`](cwru_windows_clean.csv), 3,473 windows of 0.1 s with the recording, window index, condition, fault diameter, load, speed and ten vibration features (RMS, peak, crest factor, kurtosis and skewness for each sensor). Section 3.3.7 of the notebook produces this file and Section 4.1 (modelling) reloads it, falling back to the public copy below if the local file is not there. The raw file is also available at:
 
   ```
   https://raw.githubusercontent.com/zainabarahman423-sketch/ISE518/main/cwru_windows_clean.csv
